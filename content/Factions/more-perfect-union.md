@@ -48,6 +48,10 @@
 
 The More Perfect Union, shortened as "The Union", is a popular nickname for the southwestern successor to the United States of America. In dispute with the executive [[usdp#The Preservation Act|Preservation Act]] and its murky-legality, the Union claims itself over [[richmond|Richmond]], viewing the Preservation Force as an illegal revolution. In response to "a compromised union", the republic has preserved its government system to that of Pre-Flash standards, replacing each branch under its emergency seat in Fort Worth, Texas.
 # History
+## Reformation
+Very shortly after the flash, the Texas Army National Guard worked in tandem with the rest of the cohesive shreds of government until eventual degradation and mutiny throughout the legal bodies collapsed national structure, completely isolating the state through the majority of nuclear winter. For this time, Texas would take the initiative to claim its state as the lone-surviving torchbearer of American governance, reinterpreting the nation under its emergency capital in a recovering [[fort-worth|Fort Worth]].
+
+Contact with the 
 ## Expanse
 
 # Structure
