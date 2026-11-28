@@ -8,7 +8,7 @@ In this universe, up until the Reconstruction era, the USCPF as a territory bare
 
 ![[uscpf-overview]]
 
-The USCPF (United States Civilization Preservation Force) is the post-flash successor of the United States Armed Forces under the executive [[usdp|Department of Preservation]].
+The USCPF (United States Civilization Preservation Force), colloquially named "The Federals", is the post-flash successor of the United States Armed Forces under the executive [[usdp|Department of Preservation]].
 
 After the Preservation Act, all acting entities, technology, and personnel under the US military are indefinitely under the jurisdiction of the USCPF and its leading Cabal (non-voluntarily).
 
